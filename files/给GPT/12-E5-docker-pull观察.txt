@@ -1,0 +1,50 @@
+{
+  "path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\docker-pull2876867217",
+  "exists": true,
+  "files": [
+    {
+      "file": "blobs\\sha256\\29107fccdef472ead0c30f0cc3e4676fa4833ff9d9d9392bcbe8688d5f9521aa",
+      "size": 481,
+      "mtime": "2026-12-27T20:05:24.143786"
+    },
+    {
+      "file": "blobs\\sha256\\c2cf77d423e50e66d041d84231a248757f99e2cb35076425cbb7a39efcf1609f",
+      "size": 846,
+      "mtime": "2026-12-27T20:05:26.537997"
+    },
+    {
+      "file": "blobs\\sha256\\d29b95b2e3dd19dde850137abeb98b4919f7cbf5a03ce8f191fd07b2f6d4f8fa",
+      "size": 3115,
+      "mtime": "2026-12-27T20:05:23.506338"
+    },
+    {
+      "file": "ingest\\928869c062a22a6adc9d2a473e01cd0ac911b35be1a6254b92c4bb831d62d702\\data",
+      "size": 26214400,
+      "mtime": "2026-12-27T20:30:49.810790"
+    },
+    {
+      "file": "ingest\\928869c062a22a6adc9d2a473e01cd0ac911b35be1a6254b92c4bb831d62d702\\ref",
+      "size": 77,
+      "mtime": "2026-12-27T20:05:24.149436"
+    },
+    {
+      "file": "ingest\\928869c062a22a6adc9d2a473e01cd0ac911b35be1a6254b92c4bb831d62d702\\startedat",
+      "size": 32,
+      "mtime": "2026-12-27T20:05:24.151058"
+    },
+    {
+      "file": "ingest\\928869c062a22a6adc9d2a473e01cd0ac911b35be1a6254b92c4bb831d62d702\\total",
+      "size": 8,
+      "mtime": "2026-12-27T20:05:24.156496"
+    },
+    {
+      "file": "ingest\\928869c062a22a6adc9d2a473e01cd0ac911b35be1a6254b92c4bb831d62d702\\updatedat",
+      "size": 32,
+      "mtime": "2026-12-27T20:05:24.154879"
+    }
+  ],
+  "ref": "layer-sha256:39765dab8692aecb49e6f64b8fb50aaa2700a9443dc2cad924d10184fa4bf81a",
+  "total_bytes": 36369969,
+  "inference_log_tail": "\n[2026-12-27T12:05:02.801486800Z][inference.model-manager] Successfully initialized store\n[2026-12-27T12:05:02.807114700Z][inference] 3 backends available\n[2026-12-27T12:05:06.346572400Z][inference] Reconciling service state on initialization\n[2026-12-27T12:05:06.346572400Z][inference] Reconciling service state on settings change\n[2026-12-27T12:05:06.347631400Z][inference] downloadLatestLlamaCpp\n[2026-12-27T12:05:11.105395600Z][inference][W] failed to read current llama.cpp version: open C:\\Users\\Lenovo\\.docker\\bin\\inference\\.llamacpp_version: The system cannot find the path specified.[2026-12-27T12:05:11.105395600Z][inference][W] proceeding to update llama.cpp binary\n[2026-12-27T12:05:11.106428500Z][inference] Extracting image\n",
+  "docker_images_count": 0
+}
