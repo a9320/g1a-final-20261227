@@ -1,0 +1,357 @@
+﻿[
+    {
+        "TimeCreated":  "\/Date(1798366087918)\/",
+        "Id":  2082,
+        "Message":  "公用配置文件中的Windows Defender 防火墙设置已更改。\r\n新设置：\r\n\t类型：\t启用 Windows Defender 防火墙\r\n\t值：\t是\r\n\t修改用户：\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码：\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366118797)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{9c9f8296-4be2-4d88-a25a-79dfd615fe06}\r\n\t规则名称:\tbench-pilot-g1-block-prog\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\tE:\\bench-pilot-20261227\\tools\\curl.exe\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366185392)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{45b6151b-25f1-4675-869d-ad3d68ca8d81}\r\n\t规则名称:\tbench-test-override\r\n\t源:\t本地\r\n\t活动:\t否\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t允许\r\n\t应用程序路径:\tC:\\Windows\\System32\\curl.exe\r\n\t服务名称:\t\r\n\t协议:\tTCP\r\n\t安全选项:\t要求身份验证\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366186246)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{45b6151b-25f1-4675-869d-ad3d68ca8d81}\r\n\t规则名称： \tbench-test-override\r\n\t修改用户： \tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366186255)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{42ae2008-a763-4be8-8726-086fa8eea754}\r\n\t规则名称:\tbench-test-override\r\n\t源:\t本地\r\n\t活动:\t否\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t允许\r\n\t应用程序路径:\tC:\\Windows\\System32\\curl.exe\r\n\t服务名称:\t\r\n\t协议:\tTCP\r\n\t安全选项:\t要求身份验证，不允许封装\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366187144)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{42ae2008-a763-4be8-8726-086fa8eea754}\r\n\t规则名称： \tbench-test-override\r\n\t修改用户： \tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366208787)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{9c9f8296-4be2-4d88-a25a-79dfd615fe06}\r\n\t规则名称： \tbench-pilot-g1-block-prog\r\n\t修改用户： \tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366210645)\/",
+        "Id":  2082,
+        "Message":  "公用配置文件中的Windows Defender 防火墙设置已更改。\r\n新设置：\r\n\t类型：\t启用 Windows Defender 防火墙\r\n\t值：\t否\r\n\t修改用户：\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码：\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366548800)\/",
+        "Id":  2095,
+        "Message":  "Hyper-V VM 创建程序已向防火墙服务注册。\r\n\r\n错误代码：\t183\r\nID：\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\n友好名称：\tWSL"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366548812)\/",
+        "Id":  2088,
+        "Message":  "Hyper-V 防火墙 VM 设置已更改。\r\n错误代码：\t0\r\n源：\t7\r\nVM 创建者 ID：\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\n设置：\t启用 Loopback\r\n\t值：\t1\r\n\t修改用户：\tS-1-5-18\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366548827)\/",
+        "Id":  2091,
+        "Message":  "已添加 Hyper-V 规则。\r\n\r\nError Code:\t0\r\nOrigin:\t本地\r\nRule ID:\tWslCore-Allow-Inbound-ICMPv6-1-40e0ac32-46a5-438a-a0b2-2b479e8f2e90\r\nRule Name:\tWslCore Inbound ICMPv6 Default Allow Rule\r\nVM Creator ID:\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\nPriority:\t0\r\nDirection:\t入站\r\nAction:\t3\r\nProtocol:\tICMP V6\r\nLocal Ports:\t135,136,1,3\r\nRemote Ports:\t*\r\nLocal Addresses:\t*\r\nRemote Addresses:\t*\r\nActive:\t是\r\nModifying User:\tS-1-5-18\r\n\tModifying Application:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366548838)\/",
+        "Id":  2091,
+        "Message":  "已添加 Hyper-V 规则。\r\n\r\nError Code:\t0\r\nOrigin:\t本地\r\nRule ID:\tWslCore-Allow-Inbound-ICMPv4-1-40e0ac32-46a5-438a-a0b2-2b479e8f2e90\r\nRule Name:\tWslCore Inbound ICMPv4 Default Allow Rule\r\nVM Creator ID:\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\nPriority:\t0\r\nDirection:\t入站\r\nAction:\t3\r\nProtocol:\tICMP V4\r\nLocal Ports:\t3,11\r\nRemote Ports:\t*\r\nLocal Addresses:\t*\r\nRemote Addresses:\t*\r\nActive:\t是\r\nModifying User:\tS-1-5-18\r\n\tModifying Application:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366548848)\/",
+        "Id":  2091,
+        "Message":  "已添加 Hyper-V 规则。\r\n\r\nError Code:\t0\r\nOrigin:\t本地\r\nRule ID:\tWslCore-Allow-Inbound-mDNS-IPv4-1-40e0ac32-46a5-438a-a0b2-2b479e8f2e90\r\nRule Name:\tWslCore Inbound IPv4 mDNS Default Allow Rule\r\nVM Creator ID:\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\nPriority:\t0\r\nDirection:\t入站\r\nAction:\t3\r\nProtocol:\tUDP\r\nLocal Ports:\t5353\r\nRemote Ports:\t*\r\nLocal Addresses:\t224.0.0.251-224.0.0.251\r\nRemote Addresses:\t*\r\nActive:\t是\r\nModifying User:\tS-1-5-18\r\n\tModifying Application:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366548858)\/",
+        "Id":  2091,
+        "Message":  "已添加 Hyper-V 规则。\r\n\r\nError Code:\t0\r\nOrigin:\t本地\r\nRule ID:\tWslCore-Allow-Inbound-mDNS-IPv6-1-40e0ac32-46a5-438a-a0b2-2b479e8f2e90\r\nRule Name:\tWslCore Inbound IPv6 mDNS Default Allow Rule\r\nVM Creator ID:\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\nPriority:\t0\r\nDirection:\t入站\r\nAction:\t3\r\nProtocol:\tUDP\r\nLocal Ports:\t5353\r\nRemote Ports:\t*\r\nLocal Addresses:\tff02::fb-ff02::fb\r\nRemote Addresses:\t*\r\nActive:\t是\r\nModifying User:\tS-1-5-18\r\n\tModifying Application:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798366548928)\/",
+        "Id":  2085,
+        "Message":  "已创建 Hyper-V 端口.\r\n\r\n错误代码：\t0\r\n活动 GUID：\t{ba88a451-5d79-42fb-8bef-12d6ef86f010}\r\n交换机名称：\t790E58B4-7939-4434-9358-89AE7DDBE87E\r\n端口名称：\t24AE0ADF-8565-4A26-A95D-12A81F2C5249\r\nVM 创建者 ID：\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\n接口 GUID：\t{00000000-0000-0000-0000-000000000000}\r\n分区 GUID：\t{beec16dc-ceda-4780-aeb3-bac4312c82f4}\r\n约束：\t否"
+    },
+    {
+        "TimeCreated":  "\/Date(1798367799917)\/",
+        "Id":  2010,
+        "Message":  "已在接口上更改网络配置文件。\r\n\r\n适配器 GUID:\t{964e70a4-cd87-1855-257e-573f68e850f7}\r\n适配器名称:\tiftype53_32769\r\n旧配置文件:\t公用\r\n新配置文件:\t无"
+    },
+    {
+        "TimeCreated":  "\/Date(1798367893633)\/",
+        "Id":  2087,
+        "Message":  "Deleted Hyper-V Port.\r\n\r\nError code:\t0\r\nActivity GUID:\t{ba88a451-5d79-42fb-8bef-12d6ef86f010}\r\nSwitch Name:\t790E58B4-7939-4434-9358-89AE7DDBE87E\r\nPort Name:\t24AE0ADF-8565-4A26-A95D-12A81F2C5249"
+    },
+    {
+        "TimeCreated":  "\/Date(1798367896559)\/",
+        "Id":  2010,
+        "Message":  "已在接口上更改网络配置文件。\r\n\r\n适配器 GUID:\t{0c8b9a86-dcb6-44a9-b5a1-9352570097ad}\r\n适配器名称:\twireless_32768\r\n旧配置文件:\t公用\r\n新配置文件:\t无"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587258)\/",
+        "Id":  2084,
+        "Message":  "添加了重复规则\r\n\r\n规则名称:\tPort 56001 TCP\r\n"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587258)\/",
+        "Id":  2084,
+        "Message":  "添加了重复规则\r\n\r\n规则名称:\tPort 57002 TCP\r\n"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587258)\/",
+        "Id":  2084,
+        "Message":  "添加了重复规则\r\n\r\n规则名称:\tPort 57001 TCP\r\n"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587258)\/",
+        "Id":  2084,
+        "Message":  "添加了重复规则\r\n\r\n规则名称:\t@{AppUp.IntelGraphicsExperience_1.100.5688.0_x64__8j3eq9eme6ctt?ms-resource://AppUp.IntelGraphicsExperience/Resources/System_Item_Title_IntelGraphicsControlPanel}\r\n"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587258)\/",
+        "Id":  2084,
+        "Message":  "添加了重复规则\r\n\r\n规则名称:\t@{Microsoft.XboxIdentityProvider_12.130.16001.0_x64__8wekyb3d8bbwe?ms-resource://Microsoft.XboxIdentityProvider/Resources/DisplayName}\r\n"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587281)\/",
+        "Id":  2059,
+        "Message":  "已从此计算机上的 Windows Defender 防火墙配置中删除所有规则。\r\n\r\n\t存储类型:\t12\r\n\tModifyingUser:\tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\tModifyingApplication:\tC:\\WINDOWS\\System32\\svchost.exe\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587281)\/",
+        "Id":  2051,
+        "Message":  "租户限制策略更新\r\n\r\n错误代码： \t0\r\n策略更改： \t0\r\n"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587293)\/",
+        "Id":  2010,
+        "Message":  "已在接口上更改网络配置文件。\r\n\r\n适配器 GUID:\t{ff6373a8-d44c-4fe2-8ecb-689f95c412d9}\r\n适配器名称:\tethernet_32777\r\n旧配置文件:\t无\r\n新配置文件:\t公用"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587309)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tdefenderaiplatformhostS-1-5-18-Out-Block\r\n\t规则名称： \tDefender Subsystem AI Platform Host\r\n\t修改用户： \tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序： \tC:\\WINDOWS\\System32\\svchost.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587309)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tdefenderaiplatformhostS-1-5-18-In-Block\r\n\t规则名称： \tDefender Subsystem AI Platform Host\r\n\t修改用户： \tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序： \tC:\\WINDOWS\\System32\\svchost.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587317)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\tdefenderaiplatformhostS-1-5-18-In-Block\r\n\t规则名称:\tDefender Subsystem AI Platform Host\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t入站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\t\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序:\tC:\\WINDOWS\\System32\\svchost.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587317)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\tdefenderaiplatformhostS-1-5-18-Out-Block\r\n\t规则名称:\tDefender Subsystem AI Platform Host\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\t\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序:\tC:\\WINDOWS\\System32\\svchost.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587323)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tdefenderaiplatformhostS-1-5-18-Out-Block\r\n\t规则名称： \tDefender Subsystem AI Platform Host\r\n\t修改用户： \tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序： \tC:\\WINDOWS\\System32\\svchost.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587324)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tdefenderaiplatformhostS-1-5-18-In-Block\r\n\t规则名称： \tDefender Subsystem AI Platform Host\r\n\t修改用户： \tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序： \tC:\\WINDOWS\\System32\\svchost.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587334)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\tdefenderaiplatformhostS-1-5-18-In-Block\r\n\t规则名称:\tDefender Subsystem AI Platform Host\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t入站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\t\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序:\tC:\\WINDOWS\\System32\\svchost.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371587335)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\tdefenderaiplatformhostS-1-5-18-Out-Block\r\n\t规则名称:\tDefender Subsystem AI Platform Host\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\t\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序:\tC:\\WINDOWS\\System32\\svchost.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371597465)\/",
+        "Id":  2010,
+        "Message":  "已在接口上更改网络配置文件。\r\n\r\n适配器 GUID:\t{ff6373a8-d44c-4fe2-8ecb-689f95c412d9}\r\n适配器名称:\tethernet_32777\r\n旧配置文件:\t公用\r\n新配置文件:\t无"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371597500)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tHNS Container Networking -Docker DNS (System32-TCP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t规则名称： \t\r\n\t修改用户： \tS-1-5-18\r\n\t修改应用程序： \t\r\n\t错误代码： \t2"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371597500)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tHNS Container Networking -Docker DNS (ProgramFiles-TCP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t规则名称： \t\r\n\t修改用户： \tS-1-5-18\r\n\t修改应用程序： \t\r\n\t错误代码： \t2"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371597504)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tHNS Container Networking - ICS DNS (TCP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t规则名称： \tHNS Container Networking - ICS DNS (TCP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t修改用户： \tS-1-5-18\r\n\t修改应用程序： \tC:\\Windows\\System32\\svchost.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798371597506)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tHNS Container Networking - DNS (UDP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t规则名称： \tHNS Container Networking - DNS (UDP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t修改用户： \tS-1-5-18\r\n\t修改应用程序： \tC:\\Windows\\System32\\svchost.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798372627354)\/",
+        "Id":  2010,
+        "Message":  "已在接口上更改网络配置文件。\r\n\r\n适配器 GUID:\t{0c8b9a86-dcb6-44a9-b5a1-9352570097ad}\r\n适配器名称:\twireless_32768\r\n旧配置文件:\t无\r\n新配置文件:\t公用"
+    },
+    {
+        "TimeCreated":  "\/Date(1798372634264)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tMicrosoft.OneDriveSync_8wekyb3d8bbweS-1-5-21-1412413870-2326339522-2936311791-1001-Out-Block\r\n\t规则名称： \tOneDrive\r\n\t修改用户： \tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序： \tC:\\WINDOWS\\System32\\svchost.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798372634265)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \tMicrosoft.OneDriveSync_8wekyb3d8bbweS-1-5-21-1412413870-2326339522-2936311791-1001-In-Block\r\n\t规则名称： \tOneDrive\r\n\t修改用户： \tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序： \tC:\\WINDOWS\\System32\\svchost.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798372634453)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\tMicrosoft.OneDriveSync_8wekyb3d8bbweS-1-5-21-1412413870-2326339522-2936311791-1001-In-Block\r\n\t规则名称:\tOneDrive\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t入站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\t\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序:\tC:\\WINDOWS\\System32\\svchost.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798372634454)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\tMicrosoft.OneDriveSync_8wekyb3d8bbweS-1-5-21-1412413870-2326339522-2936311791-1001-Out-Block\r\n\t规则名称:\tOneDrive\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\t\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-80-3088073201-1464728630-1879813800-1107566885-823218052\r\n\t修改应用程序:\tC:\\WINDOWS\\System32\\svchost.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798372764483)\/",
+        "Id":  2010,
+        "Message":  "已在接口上更改网络配置文件。\r\n\r\n适配器 GUID:\t{964e70a4-cd87-1855-257e-573f68e850f7}\r\n适配器名称:\tiftype53_32769\r\n旧配置文件:\t无\r\n新配置文件:\t公用"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373105680)\/",
+        "Id":  2095,
+        "Message":  "Hyper-V VM 创建程序已向防火墙服务注册。\r\n\r\n错误代码：\t183\r\nID：\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\n友好名称：\tWSL"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373105693)\/",
+        "Id":  2088,
+        "Message":  "Hyper-V 防火墙 VM 设置已更改。\r\n错误代码：\t0\r\n源：\t7\r\nVM 创建者 ID：\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\n设置：\t启用 Loopback\r\n\t值：\t1\r\n\t修改用户：\tS-1-5-18\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373105703)\/",
+        "Id":  2091,
+        "Message":  "已添加 Hyper-V 规则。\r\n\r\nError Code:\t0\r\nOrigin:\t本地\r\nRule ID:\tWslCore-Allow-Inbound-ICMPv6-1-40e0ac32-46a5-438a-a0b2-2b479e8f2e90\r\nRule Name:\tWslCore Inbound ICMPv6 Default Allow Rule\r\nVM Creator ID:\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\nPriority:\t0\r\nDirection:\t入站\r\nAction:\t3\r\nProtocol:\tICMP V6\r\nLocal Ports:\t135,136,1,3\r\nRemote Ports:\t*\r\nLocal Addresses:\t*\r\nRemote Addresses:\t*\r\nActive:\t是\r\nModifying User:\tS-1-5-18\r\n\tModifying Application:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373105709)\/",
+        "Id":  2091,
+        "Message":  "已添加 Hyper-V 规则。\r\n\r\nError Code:\t0\r\nOrigin:\t本地\r\nRule ID:\tWslCore-Allow-Inbound-ICMPv4-1-40e0ac32-46a5-438a-a0b2-2b479e8f2e90\r\nRule Name:\tWslCore Inbound ICMPv4 Default Allow Rule\r\nVM Creator ID:\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\nPriority:\t0\r\nDirection:\t入站\r\nAction:\t3\r\nProtocol:\tICMP V4\r\nLocal Ports:\t3,11\r\nRemote Ports:\t*\r\nLocal Addresses:\t*\r\nRemote Addresses:\t*\r\nActive:\t是\r\nModifying User:\tS-1-5-18\r\n\tModifying Application:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373105716)\/",
+        "Id":  2091,
+        "Message":  "已添加 Hyper-V 规则。\r\n\r\nError Code:\t0\r\nOrigin:\t本地\r\nRule ID:\tWslCore-Allow-Inbound-mDNS-IPv4-1-40e0ac32-46a5-438a-a0b2-2b479e8f2e90\r\nRule Name:\tWslCore Inbound IPv4 mDNS Default Allow Rule\r\nVM Creator ID:\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\nPriority:\t0\r\nDirection:\t入站\r\nAction:\t3\r\nProtocol:\tUDP\r\nLocal Ports:\t5353\r\nRemote Ports:\t*\r\nLocal Addresses:\t224.0.0.251-224.0.0.251\r\nRemote Addresses:\t*\r\nActive:\t是\r\nModifying User:\tS-1-5-18\r\n\tModifying Application:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373105722)\/",
+        "Id":  2091,
+        "Message":  "已添加 Hyper-V 规则。\r\n\r\nError Code:\t0\r\nOrigin:\t本地\r\nRule ID:\tWslCore-Allow-Inbound-mDNS-IPv6-1-40e0ac32-46a5-438a-a0b2-2b479e8f2e90\r\nRule Name:\tWslCore Inbound IPv6 mDNS Default Allow Rule\r\nVM Creator ID:\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\nPriority:\t0\r\nDirection:\t入站\r\nAction:\t3\r\nProtocol:\tUDP\r\nLocal Ports:\t5353\r\nRemote Ports:\t*\r\nLocal Addresses:\tff02::fb-ff02::fb\r\nRemote Addresses:\t*\r\nActive:\t是\r\nModifying User:\tS-1-5-18\r\n\tModifying Application:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373108109)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\tHNS Container Networking - ICS DNS (TCP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t规则名称:\tHNS Container Networking - ICS DNS (TCP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t入站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t允许\r\n\t应用程序路径:\t%SystemRoot%\\system32\\svchost.exe\r\n\t服务名称:\tsharedaccess\r\n\t协议:\tTCP\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-18\r\n\t修改应用程序:\tC:\\Windows\\System32\\svchost.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373108111)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\tHNS Container Networking - DNS (UDP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t规则名称:\tHNS Container Networking - DNS (UDP-In) - 790E58B4-7939-4434-9358-89AE7DDBE87F - 0\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t入站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t允许\r\n\t应用程序路径:\t\r\n\t服务名称:\t\r\n\t协议:\tUDP\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-18\r\n\t修改应用程序:\tC:\\Windows\\System32\\svchost.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373108572)\/",
+        "Id":  2010,
+        "Message":  "已在接口上更改网络配置文件。\r\n\r\n适配器 GUID:\t{1eff0935-b515-4eca-b2f1-f1cc7c367a06}\r\n适配器名称:\tethernet_32777\r\n旧配置文件:\t无\r\n新配置文件:\t公用"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373108648)\/",
+        "Id":  2085,
+        "Message":  "已创建 Hyper-V 端口.\r\n\r\n错误代码：\t0\r\n活动 GUID：\t{e285f6d5-0561-4a20-818d-619c0bbdd4cb}\r\n交换机名称：\t790E58B4-7939-4434-9358-89AE7DDBE87E\r\n端口名称：\t1D391189-987F-4E75-B89A-A3B645351854\r\nVM 创建者 ID：\t{40e0ac32-46a5-438a-a0b2-2b479e8f2e90}\r\n接口 GUID：\t{00000000-0000-0000-0000-000000000000}\r\n分区 GUID：\t{df57c607-9a23-4bab-bc26-a8c80745e185}\r\n约束：\t否"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373843505)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{2d087cc7-3108-4029-870b-bfd0bf43da01}\r\n\t规则名称:\tbench-pilot-g1a-outbound-block-test\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\tD:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\tools\\curl-g1a.exe\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373847358)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{2d087cc7-3108-4029-870b-bfd0bf43da01}\r\n\t规则名称： \tbench-pilot-g1a-outbound-block-test\r\n\t修改用户： \tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373908360)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{ca846b40-4889-4e70-bbde-220005791bf0}\r\n\t规则名称:\tbench-pilot-g1a-outbound-block-test\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\tD:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\tools\\curl-g1a.exe\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373909831)\/",
+        "Id":  2082,
+        "Message":  "公用配置文件中的Windows Defender 防火墙设置已更改。\r\n新设置：\r\n\t类型：\t启用 Windows Defender 防火墙\r\n\t值：\t是\r\n\t修改用户：\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码：\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373912804)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{ca846b40-4889-4e70-bbde-220005791bf0}\r\n\t规则名称： \tbench-pilot-g1a-outbound-block-test\r\n\t修改用户： \tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373936403)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{9b0dc19c-c825-41fe-82a6-3b8313ccb207}\r\n\t规则名称:\tbench-pilot-g1a-outbound-block-test\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\tD:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\tools\\curl-g1a.exe\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373937374)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{9b0dc19c-c825-41fe-82a6-3b8313ccb207}\r\n\t规则名称： \tbench-pilot-g1a-outbound-block-test\r\n\t修改用户： \tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373979722)\/",
+        "Id":  2082,
+        "Message":  "公用配置文件中的Windows Defender 防火墙设置已更改。\r\n新设置：\r\n\t类型：\t启用 Windows Defender 防火墙\r\n\t值：\t否\r\n\t修改用户：\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码：\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373981548)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{30538bc2-e959-44ae-9b22-726524588c4d}\r\n\t规则名称:\tbench-pilot-g1a-outbound-block-test\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\tD:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\tools\\curl-g1a.exe\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373982536)\/",
+        "Id":  2082,
+        "Message":  "公用配置文件中的Windows Defender 防火墙设置已更改。\r\n新设置：\r\n\t类型：\t启用 Windows Defender 防火墙\r\n\t值：\t是\r\n\t修改用户：\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码：\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798373989298)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{30538bc2-e959-44ae-9b22-726524588c4d}\r\n\t规则名称： \tbench-pilot-g1a-outbound-block-test\r\n\t修改用户： \tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798374006621)\/",
+        "Id":  2082,
+        "Message":  "公用配置文件中的Windows Defender 防火墙设置已更改。\r\n新设置：\r\n\t类型：\t启用 Windows Defender 防火墙\r\n\t值：\t否\r\n\t修改用户：\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码：\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798374008534)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{eb924e5d-b7e7-48d3-a32d-2415a7660889}\r\n\t规则名称:\tbench-pilot-g1a-outbound-block-test\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\tD:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\tools\\curl-g1a.exe\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798374009741)\/",
+        "Id":  2082,
+        "Message":  "公用配置文件中的Windows Defender 防火墙设置已更改。\r\n新设置：\r\n\t类型：\t启用 Windows Defender 防火墙\r\n\t值：\t是\r\n\t修改用户：\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码：\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798374015724)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{eb924e5d-b7e7-48d3-a32d-2415a7660889}\r\n\t规则名称： \tbench-pilot-g1a-outbound-block-test\r\n\t修改用户： \tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798374017343)\/",
+        "Id":  2082,
+        "Message":  "公用配置文件中的Windows Defender 防火墙设置已更改。\r\n新设置：\r\n\t类型：\t启用 Windows Defender 防火墙\r\n\t值：\t否\r\n\t修改用户：\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序：\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码：\t0"
+    }
+]
