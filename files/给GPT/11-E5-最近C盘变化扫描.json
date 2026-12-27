@@ -1,0 +1,67 @@
+{
+  "scanned_roots": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Temp",
+    "C:\\Users\\Lenovo\\AppData\\Local\\Docker",
+    "C:\\Windows\\Temp",
+    "C:\\Windows\\Logs",
+    "C:\\ProgramData\\DockerDesktop",
+    "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft",
+    "C:\\Windows\\SoftwareDistribution"
+  ],
+  "window": "2026-12-27 20:03..20:35",
+  "recent_files": 180,
+  "recent_total_bytes": 282848845,
+  "files_over_2MB": [
+    {
+      "mb": 104.9,
+      "mtime": "2026-12-27T20:16:59.368474",
+      "path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\XLActiveKernelTrace.etl"
+    },
+    {
+      "mb": 61.3,
+      "mtime": "2026-12-27T20:28:37.632717",
+      "path": "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\WebCache\\WebCacheV01.dat"
+    },
+    {
+      "mb": 37.5,
+      "mtime": "2026-12-27T20:30:43.517496",
+      "path": "C:\\Windows\\SoftwareDistribution\\DataStore\\DataStore.edb"
+    },
+    {
+      "mb": 26.2,
+      "mtime": "2026-12-27T20:30:49.810790",
+      "path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\docker-pull2876867217\\ingest\\928869c062a22a6adc9d2a473e01cd0ac911b35be1a6254b92c4bb831d62d702\\data"
+    },
+    {
+      "mb": 6.0,
+      "mtime": "2026-12-27T20:14:04.584169",
+      "path": "C:\\Windows\\Logs\\DISM\\dism.log"
+    },
+    {
+      "mb": 4.9,
+      "mtime": "2026-12-27T20:18:49.586814",
+      "path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\241b9158-43ea-4fa8-854b-e903781011cd.tmp"
+    },
+    {
+      "mb": 4.2,
+      "mtime": "2026-12-27T20:08:33.729249",
+      "path": "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Explorer\\iconcache_32.db"
+    },
+    {
+      "mb": 4.0,
+      "mtime": "2026-12-27T20:24:54.547061",
+      "path": "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\Windows\\Notifications\\wpndatabase.db-wal"
+    },
+    {
+      "mb": 3.9,
+      "mtime": "2026-12-27T20:23:50.402828",
+      "path": "C:\\Windows\\Logs\\CBS\\CBS.log"
+    },
+    {
+      "mb": 2.1,
+      "mtime": "2026-12-27T20:09:03.389496",
+      "path": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\9b8b4b59-787b-4a50-ad60-ca6ddeb463f2.tmp"
+    }
+  ],
+  "note": "scan is sampled roots only; not full-disk; mtime-based"
+}
