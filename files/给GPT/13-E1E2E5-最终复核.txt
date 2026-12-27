@@ -1,0 +1,17 @@
+recheck_at=2026-12-27T20:33:22+08:00
+﻿timestamp=2026-12-27T20:33:20.0108183+08:00
+--- Get-NetConnectionProfile ---
+Name                 InterfaceAlias NetworkCategory
+----                 -------------- ---------------
+OPPO Reno14 4DC0 241 WLAN                    Public
+VirtualNet           VirtualNet              Public
+--- firewall profiles ---
+Name    Enabled DefaultInboundAction DefaultOutboundAction
+----    ------- -------------------- ---------------------
+Domain     True        NotConfigured         NotConfigured
+Private   False        NotConfigured         NotConfigured
+Public    False        NotConfigured         NotConfigured
+pilot_temp_rule_count=0
+docker_images=0 docker_containers=0 docker_volumes=0
+
+c_free_bytes=68547723264 (C:/)
